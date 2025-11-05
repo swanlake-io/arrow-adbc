@@ -527,6 +527,10 @@ func (c *connectionImpl) GetOptionDouble(key string) (float64, error) {
 }
 
 func (c *connectionImpl) SetOption(key, value string) error {
+	if strings.HasPrefix(key, OptionTransactionIsolationLevel) {
+		// TODO: implement transaction isolation level setting
+		return nil
+	}
 	if strings.HasPrefix(key, OptionRPCCallHeaderPrefix) {
 		name := strings.TrimPrefix(key, OptionRPCCallHeaderPrefix)
 		if value == "" {

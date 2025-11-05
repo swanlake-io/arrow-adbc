@@ -66,6 +66,7 @@ const (
 	OptionBoolSessionOptionPrefix       = "adbc.flight.sql.session.optionbool."
 	OptionStringListSessionOptionPrefix = "adbc.flight.sql.session.optionstringlist."
 	OptionLastFlightInfo                = "adbc.flight.sql.statement.exec.last_flight_info"
+	OptionTransactionIsolationLevel     = "adbc.connection.transaction.isolation_level"
 	infoDriverName                      = "ADBC Flight SQL Driver - Go"
 
 	// Oauth2 options
